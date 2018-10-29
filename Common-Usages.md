@@ -6,4 +6,5 @@
 
 ### Getting the entity that tagged the player:
 This can return `null` so make sure to check if they have an enemy first.
+
 `LivingEntity le = CombatUtil.getEnemy(player);`
