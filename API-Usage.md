@@ -1,1 +1,0 @@
-Most methods from CombatLogX can be accessed without getting an instanceof of it.
