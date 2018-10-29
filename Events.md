@@ -3,6 +3,7 @@ You can find all of these events in the following package: `com.SirBlobman.comba
 
 ## PlayerCombatTimerChangeEvent 
 - This event is fired for every second of a player's combat timer
+
 Example Usage:
 ```java
 // Send a message for every second of the timer
