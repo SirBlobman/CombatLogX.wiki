@@ -8,8 +8,8 @@ If you used a zip file, make sure to extract it into a folder first
 ```xml
 <dependencies>
     <dependency>
-        <groupId>com.SirBlobman</groupId>
-        <artifactId>CombatLogX-1.13</artifactId>
+        <groupId>com.SirBlobman.combatlogx</groupId>
+        <artifactId>CombatLogX-API</artifactId>
         <version>9.0.0.0</version>
     </dependency>
 </dependencies>
