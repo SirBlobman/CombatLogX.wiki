@@ -15,4 +15,4 @@ If you used a zip file, make sure to extract it into a folder first
 </dependencies>
 ```
 
-4. You can now create an expansion. Examples are provided [Here](https://github.com/SirBlobman/CombatLogX/tree/master/new/expansion)
+4. You can now create an expansion. Examples are provided [Here](https://github.com/SirBlobman/CombatLogX/tree/master/expansion)
